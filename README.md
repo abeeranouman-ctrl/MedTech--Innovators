@@ -15,3 +15,28 @@ Group: MedTech Innovators
 Planning and Analysis - Chapters 1-3
 Site Map + Wireframes for 6 pages:
 Home, About, Services, Doctors, FAQ, Appointment
+## Website Pages
+
+- Home
+- About
+- Services
+- Doctors
+- FAQ
+- Appointment
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Project Features
+
+- Responsive website
+- Doctor specialty filter
+- FAQ accordion
+- Image slider
+- Appointment-request form
+- JavaScript form validation
+- Mobile navigation menu
